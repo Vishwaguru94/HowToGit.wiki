@@ -1,1 +1,1 @@
-Welcome to the HowToGit wiki!
+Welcome to the HowTo_____ wiki!
